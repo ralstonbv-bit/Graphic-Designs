@@ -4,21 +4,23 @@ Welcome to my Graphic Design Portfolio! This repository showcases my creativity,
 
 🖼️ Featured Designs
 
- 1. Movie Poster 🎬
+1. Avengers: Doomsday – Fan-Made Poster 🦸
 
-A creative movie poster designed to capture attention through visual storytelling, engaging imagery, typography, and cinematic composition.
-![Movie Poster](MOVIE%20POSTER.jpg)
+A cinematic fan-made poster inspired by Marvel's Avengers: Doomsday, featuring dramatic visuals, character composition, image manipulation, and cinematic effects.
 
+![Avengers Doomsday Poster](AVENGERSDOOMSDAY%20POSTER.png)
+
+ 
  2. Food Event Poster 🍔
 
 A promotional poster created for a food-themed event, focusing on attractive visuals, creative layouts, colour combinations, and engaging typography.
 ![Event Poster](FOOD%20POSTER.jpg)
 
-3. Avengers: Doomsday – Fan-Made Poster 🦸
+3.  Movie Poster 🎬
 
-A cinematic fan-made poster inspired by Marvel's Avengers: Doomsday, featuring dramatic visuals, character composition, image manipulation, and cinematic effects.
+A creative movie poster designed to capture attention through visual storytelling, engaging imagery, typography, and cinematic composition.
+![Movie Poster](MOVIE%20POSTER.jpg)
 
-![Avengers Doomsday Poster](AVENGERSDOOMSDAY%20POSTER.jpg)
 
  🛠️ Tools & Techniques
 
