@@ -8,7 +8,7 @@ Welcome to my Graphic Design Portfolio! This repository showcases my creativity,
 
 A cinematic fan-made poster inspired by Marvel's Avengers: Doomsday, featuring dramatic visuals, character composition, image manipulation, and cinematic effects.
 
-![Avengers Doomsday Poster](AVENGERSDOOMSDAY%20POSTER.png)
+![Avengers Doomsday Poster](AVENGERS%20DOOMSDAY%20POSTER.png)
 
  
  2. Food Event Poster 🍔
